@@ -2,18 +2,15 @@
 <html lang="en" data-base="/rhode-island-eats">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YfPxYBJDc639ac4gHFGjFpJLVatKf6JcrBZeF/tuACM='; style-src 'sha256-sQOThUgDwoVFC+NM9vLdEnWmj6fMy+fiFUcHDNHbOwo='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'sha256-jxiuiAtCzAxvxnBC7qaKDrVtQ72wIjZQNTSrSrHrkUA='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rhode Island Eats: Clam Shacks, Wieners &amp; Restaurant App</title>
-<meta name="description" content="Hot wieners, clam shacks, Federal Hill and frozen lemonade: a free iPhone and iPad guide to 2,828 Rhode Island restaurants in all 39 cities and towns.">
+<title>Rhode Island Eats: Clam Shacks, Wieners &amp; Restaurant Guide</title>
+<meta name="description" content="Hot wieners, clam shacks, Federal Hill and frozen lemonade: a free guide to 2,828 Rhode Island restaurants in all 39 cities and towns, with hand-checked lists.">
 <link rel="canonical" href="https://nickstrom5.github.io/rhode-island-eats/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#1d3f73">
-<!-- Smart App Banner: once the App Store Connect record exists, replace APP_ID with the numeric Apple ID and uncomment.
-<meta name="apple-itunes-app" content="app-id=APP_ID">
--->
-<meta property="og:title" content="Rhode Island Eats: Clam Shacks, Wieners &amp; Restaurant App">
-<meta property="og:description" content="Hot wieners, clam shacks, Federal Hill and frozen lemonade: a free iPhone and iPad guide to 2,828 Rhode Island restaurants in all 39 cities and towns.">
+<meta property="og:title" content="Rhode Island Eats: Clam Shacks, Wieners &amp; Restaurant Guide">
+<meta property="og:description" content="Hot wieners, clam shacks, Federal Hill and frozen lemonade: a free guide to 2,828 Rhode Island restaurants in all 39 cities and towns, with hand-checked lists.">
 <meta property="og:url" content="https://nickstrom5.github.io/rhode-island-eats/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rhode Island Eats">
@@ -23,8 +20,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Rhode Island Eats: Clam shacks, wieners &amp; more. Rhode Island restaurants, with hand-checked hot wieners, clam shacks, Federal Hill and frozen lemonade.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rhode Island Eats: Clam Shacks, Wieners &amp; Restaurant App">
-<meta name="twitter:description" content="Hot wieners, clam shacks, Federal Hill and frozen lemonade: a free iPhone and iPad guide to 2,828 Rhode Island restaurants in all 39 cities and towns.">
+<meta name="twitter:title" content="Rhode Island Eats: Clam Shacks, Wieners &amp; Restaurant Guide">
+<meta name="twitter:description" content="Hot wieners, clam shacks, Federal Hill and frozen lemonade: a free guide to 2,828 Rhode Island restaurants in all 39 cities and towns, with hand-checked lists.">
 <meta name="twitter:image" content="https://nickstrom5.github.io/rhode-island-eats/og.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D3F73'/%3E%3Cpath d='M35.8 24.3L43.5 9.0' stroke='%23F4F1EA' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M19.2 14.1H44.8L41.6 53.1H22.4Z' fill='%23DCE6F0'/%3E%3Cpath d='M20.2 21.8H43.8L41.3 51.8H22.7Z' fill='%23C9976B'/%3E%3Crect x='20.2' y='21.8' width='23.7' height='2.6' fill='%23E8D2B8'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="/rhode-island-eats/favicon-32.png">
@@ -87,10 +84,6 @@
   .step { display: flex; gap: 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .step .n { flex: 0 0 32px; height: 32px; border-radius: 50%; background: var(--orange); color: var(--on-orange); font-weight: 800; display: grid; place-items: center; }
   .step p { margin: 4px 0 0; color: var(--ink2); }
-  .shots { display: flex; gap: 14px; overflow-x: auto; margin: 0 -20px; padding: 4px 20px 14px; scroll-snap-type: x proximity; list-style: none; }
-  .shots li { flex: 0 0 auto; width: 210px; scroll-snap-align: start; }
-  .shots img { display: block; width: 210px; height: auto; border-radius: 24px; border: 1px solid var(--rule); background: var(--surface2); }
-  .shots p { font-size: 14px; color: var(--muted); margin: 8px 2px 0; }
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .card h3 { font: 900 20px/1.1 var(--head-font); letter-spacing: .01em; }
@@ -170,26 +163,6 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "MobileApplication",
-   "@id": "https://nickstrom5.github.io/rhode-island-eats/#app",
-   "name": "Rhode Island Eats: Restaurants",
-   "alternateName": [
-    "Rhode Island Eats",
-    "Rhode Island Eats: Clam Shacks, Wieners \u0026 More"
-   ],
-   "description": "A free guide to 2,828 Rhode Island restaurants in all 39 cities and towns, with hand-checked lists of hot wieners, clam shacks and stuffies, Federal Hill Italian, bakery pizza strips and frozen lemonade, and 6 James Beard honorees. Sort by distance, open Apple Maps' live place card for hours and photos, and save places for your next trip.",
-   "url": "https://nickstrom5.github.io/rhode-island-eats/",
-   "image": "https://nickstrom5.github.io/rhode-island-eats/og.png",
-   "operatingSystem": "iOS, iPadOS",
-   "applicationCategory": "TravelApplication",
-   "applicationSubCategory": "Food \u0026 Drink",
-   "inLanguage": "en",
-   "publisher": {
-    "@id": "https://nickstrom5.github.io/rhode-island-eats/#org"
-   },
-   "screenshot": "https://nickstrom5.github.io/rhode-island-eats/img/screen-home.png"
-  },
-  {
    "@type": "Organization",
    "@id": "https://nickstrom5.github.io/rhode-island-eats/#org",
    "name": "Rhode Island Eats",
@@ -218,10 +191,8 @@
    "@type": "WebSite",
    "@id": "https://nickstrom5.github.io/rhode-island-eats/#website",
    "name": "Rhode Island Eats",
-   "alternateName": [
-    "Rhode Island Eats app"
-   ],
    "url": "https://nickstrom5.github.io/rhode-island-eats/",
+   "description": "A free guide to 2,828 Rhode Island restaurants in all 39 cities and towns, with hand-checked lists of hot wieners, clam shacks and stuffies, Federal Hill Italian, bakery pizza strips and frozen lemonade, and 6 James Beard honorees.",
    "inLanguage": "en",
    "publisher": {
     "@id": "https://nickstrom5.github.io/rhode-island-eats/#org"
@@ -241,7 +212,7 @@
    "name": "Is Rhode Island Eats free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Completely: no price, no ads, no in-app purchases and no account to create. It's an iPhone and iPad app on its way to the App Store, with no Android version yet; until it's out, the web search here works in any browser."
+    "text": "Completely: no price, no ads and no account to create. It's a website, so it works in any browser, on any phone or computer. The same guide is in Eats Ranked for iPhone and iPad, coming soon to the App Store."
    }
   },
   {
@@ -281,7 +252,7 @@
    "name": "Does it show ratings and reviews?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Not from us. Tapping a place opens Apple Maps' own card inside the app, with Apple's current ratings, hours, photos and directions. None of our lists is sorted by anyone's rating."
+    "text": "Not from us. In the web search, each place links to Apple Maps, which has Apple's current ratings, hours, photos and directions. None of our lists is sorted by anyone's rating."
    }
   },
   {
@@ -289,7 +260,7 @@
    "name": "Does it need my location?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Location only matters for putting the nearest places first. If you share it, it stays on your iPhone or iPad and never reaches us, and the app works fine without it. On this website, Near me reads your location inside your browser and nowhere else."
+    "text": "No. Location only matters for putting the nearest places first, and the search works fine without it. If you share it, Near me reads your location inside your browser and nowhere else; it never reaches us."
    }
   },
   {
@@ -320,11 +291,11 @@
   <div class="stripes" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18Q12 2 24 18Z" fill="#1d3f73"/><path d="M24 18Q36 2 48 18Z" fill="#1d3f73"/><path d="M48 18Q60 2 72 18Z" fill="#1d3f73"/><path d="M72 18Q84 2 96 18Z" fill="#1d3f73"/><path d="M96 18Q108 2 120 18Z" fill="#1d3f73"/><path d="M120 18Q132 2 144 18Z" fill="#1d3f73"/><path d="M144 18Q156 2 168 18Z" fill="#1d3f73"/><path d="M168 18Q180 2 192 18Z" fill="#1d3f73"/><path d="M192 18Q204 2 216 18Z" fill="#1d3f73"/><path d="M216 18Q228 2 240 18Z" fill="#1d3f73"/><path d="M240 18Q252 2 264 18Z" fill="#1d3f73"/><path d="M264 18Q276 2 288 18Z" fill="#1d3f73"/><path d="M288 18Q300 2 312 18Z" fill="#1d3f73"/><path d="M312 18Q324 2 336 18Z" fill="#1d3f73"/><path d="M336 18Q348 2 360 18Z" fill="#1d3f73"/><path d="M360 18Q372 2 384 18Z" fill="#1d3f73"/><path d="M384 18Q396 2 408 18Z" fill="#1d3f73"/><path d="M408 18Q420 2 432 18Z" fill="#1d3f73"/><path d="M432 18Q444 2 456 18Z" fill="#1d3f73"/><path d="M456 18Q468 2 480 18Z" fill="#1d3f73"/><path d="M480 18Q492 2 504 18Z" fill="#1d3f73"/><path d="M504 18Q516 2 528 18Z" fill="#1d3f73"/><path d="M528 18Q540 2 552 18Z" fill="#1d3f73"/><path d="M552 18Q564 2 576 18Z" fill="#1d3f73"/><path d="M576 18Q588 2 600 18Z" fill="#1d3f73"/><path d="M600 18Q612 2 624 18Z" fill="#1d3f73"/><path d="M624 18Q636 2 648 18Z" fill="#1d3f73"/><path d="M648 18Q660 2 672 18Z" fill="#1d3f73"/><path d="M672 18Q684 2 696 18Z" fill="#1d3f73"/><path d="M696 18Q708 2 720 18Z" fill="#1d3f73"/><path d="M720 18Q732 2 744 18Z" fill="#1d3f73"/><path d="M744 18Q756 2 768 18Z" fill="#1d3f73"/><path d="M768 18Q780 2 792 18Z" fill="#1d3f73"/><path d="M792 18Q804 2 816 18Z" fill="#1d3f73"/><path d="M816 18Q828 2 840 18Z" fill="#1d3f73"/><path d="M840 18Q852 2 864 18Z" fill="#1d3f73"/><path d="M864 18Q876 2 888 18Z" fill="#1d3f73"/><path d="M888 18Q900 2 912 18Z" fill="#1d3f73"/><path d="M912 18Q924 2 936 18Z" fill="#1d3f73"/><path d="M936 18Q948 2 960 18Z" fill="#1d3f73"/><path d="M960 18Q972 2 984 18Z" fill="#1d3f73"/><path d="M984 18Q996 2 1008 18Z" fill="#1d3f73"/><path d="M1008 18Q1020 2 1032 18Z" fill="#1d3f73"/><path d="M1032 18Q1044 2 1056 18Z" fill="#1d3f73"/><path d="M1056 18Q1068 2 1080 18Z" fill="#1d3f73"/><path d="M1080 18Q1092 2 1104 18Z" fill="#1d3f73"/><path d="M1104 18Q1116 2 1128 18Z" fill="#1d3f73"/><path d="M1128 18Q1140 2 1152 18Z" fill="#1d3f73"/><path d="M1152 18Q1164 2 1176 18Z" fill="#1d3f73"/><path d="M1176 18Q1188 2 1200 18Z" fill="#1d3f73"/><rect x="0" y="18" width="1200" height="6" fill="#f2c14e"/></svg></div>
   <main id="main">
   <section class="hero">
-    <p class="kicker">Rhode Island Eats: Clam shacks, wieners & more for iPhone and iPad</p>
+    <p class="kicker">Rhode Island Eats: Clam shacks, wieners & more</p>
     <h1>Rhode Island restaurants, clam shacks to Federal Hill</h1>
     <p class="lede">Looking for hot wieners up the arm, clam cakes in Galilee, a red-sauce table on Atwells Avenue or a frozen lemonade on the way home? Rhode Island Eats starts with lists we checked place by place, adds the James Beard honorees, and maps 2,828 restaurants, cafés, bars and bakeries in all 39 Rhode Island cities and towns, Block Island included.</p>
-    <div class="cta-row"><a class="btn store-btn" href="mailto:nick@eatsranked.com?subject=Rhode%20Island%20Eats%20early%20access&amp;body=Send%20me%20the%20TestFlight%20link."><span class="store-label">Ask for early access</span></a><a class="btn btn-ghost" href="/rhode-island-eats/explore/">Search on the web</a><span class="pill store-note">No charge, no ads, no sign-in. The App Store release is on its way.</span></div>
-    <ul class="stats" aria-label="What's in the app">
+    <div class="cta-row"><a class="btn" href="/rhode-island-eats/explore/">Search Rhode Island restaurants</a><span class="pill">No charge, no ads, no sign-in. Also in <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked for iPhone and iPad</a>, coming soon to the App Store.</span></div>
+    <ul class="stats" aria-label="What's in the guide">
       <li><b>59</b><span>hand-checked places</span></li>
       <li><b>6</b><span>James Beard honorees</span></li>
       <li><b>39</b><span>cities &amp; towns</span></li>
@@ -345,16 +316,9 @@
       <li class="step"><div class="n" aria-hidden="true">3</div><div><h3>Head out.</h3><p>Check today's hours and photos on Apple Maps' card, call ahead, get directions, or save the place for the next trip.</p></div></li>
     </ol>
   </section>
-
-  <section id="screens">
-    <h2>Inside the app</h2>
-    <ul class="shots" tabindex="0" aria-label="Rhode Island Eats app screenshots">
-      <li><picture><source srcset="/rhode-island-eats/img/screen-home.webp" type="image/webp"><img src="/rhode-island-eats/img/screen-home.png" alt="The Rhode Island Eats home screen: a search box and guide cards for Hot Wieners, Clam Shacks &amp; Stuffies, Federal Hill Italian and more, each with its count of places." width="480" height="1043" loading="lazy" decoding="async"></picture><p>A guide for each Rhode Island craving.</p></li><li><picture><source srcset="/rhode-island-eats/img/screen-wieners.webp" type="image/webp"><img src="/rhode-island-eats/img/screen-wieners.png" alt="The hand-checked hot wieners list in Rhode Island Eats, nearest first, with each place&#x27;s town and distance." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Hot wieners nearest you.</p></li><li><picture><source srcset="/rhode-island-eats/img/screen-detail.webp" type="image/webp"><img src="/rhode-island-eats/img/screen-detail.png" alt="Olneyville New York System in Rhode Island Eats: its address, America&#x27;s Classic and hot wiener tags, a button for Apple Maps&#x27; ratings, hours and photos, Directions and Call buttons, a small map and the hand-checked notes." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Each place, hand-checked notes and all.</p></li><li><picture><source srcset="/rhode-island-eats/img/screen-map.webp" type="image/webp"><img src="/rhode-island-eats/img/screen-map.png" alt="The Rhode Island Eats map around downtown Providence, with pins and numbered clusters and filter buttons for Rhode Island picks and honors." width="480" height="1043" loading="lazy" decoding="async"></picture><p>The map, by guide.</p></li><li><picture><source srcset="/rhode-island-eats/img/screen-clams.webp" type="image/webp"><img src="/rhode-island-eats/img/screen-clams.png" alt="The clam shacks and stuffies list in Rhode Island Eats, nearest to Galilee first." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Clam shacks, nearest first.</p></li>
-    </ul>
-  </section>
   <section id="guides">
     <h2>Rhode Island food guides</h2>
-    <p class="sub">The app's lists with enough places have their own page here, free to read.</p>
+    <p class="sub">Each list with enough places has its own page here, free to read.</p>
     <div class="grid2">
       <a class="card gc gc-wieners" href="/rhode-island-eats/rhode-island-hot-wieners.html"><b>6</b><h3>Hot wieners</h3><p>6 hand-checked places, all the way.</p></a><a class="card gc gc-clams" href="/rhode-island-eats/rhode-island-clam-shacks.html"><b>13</b><h3>Clam shacks &amp; stuffies</h3><p>13 hand-checked places for clam cakes, chowder and stuffies.</p></a><a class="card gc gc-fedhill" href="/rhode-island-eats/federal-hill-italian-restaurants.html"><b>7</b><h3>Federal Hill Italian</h3><p>7 hand-checked places on Atwells Avenue.</p></a><a class="card gc gc-sweets" href="/rhode-island-eats/rhode-island-frozen-lemonade-ice-cream.html"><b>26</b><h3>Frozen lemonade &amp; creameries</h3><p>26 hand-checked places for frozen lemonade and ice cream.</p></a>
       
@@ -371,28 +335,28 @@
 
   <section id="pricing">
     <h2>Free, with no catch</h2>
-    <p class="sub">The app costs nothing, shows no ads and sells nothing inside, and there's no account to make. The lists ship inside the app, so they open right away and keep working when the signal drops out on the ferry to Block Island.</p>
+    <p class="sub">Rhode Island Eats costs nothing, shows no ads and sells nothing, and there's no account to make. The guides and the search are open to anyone with a browser. The Eats Ranked app keeps a state's lists on the phone, so they still open when the signal drops out on the ferry to Block Island.</p>
   </section>
 
   <section id="privacy">
-    <h2>What stays on your phone</h2>
-    <p class="sub">Rhode Island Eats collects nothing about you: no sign-in, no analytics, no ads. Location, if you turn it on, only puts the nearest places first, and your saved places are kept on the phone or iPad. The website has no cookies and no trackers. <a href="/rhode-island-eats/privacy.html">The privacy policy</a> has the details.</p>
+    <h2>What stays in your browser</h2>
+    <p class="sub">Rhode Island Eats collects nothing about you: no sign-in, no analytics, no ads, no cookies and no trackers. Location, if you share it, only puts the nearest places first, and it is read inside your browser; the places you save are kept there too. <a href="/rhode-island-eats/privacy.html">The privacy policy</a> has the details.</p>
   </section>
 
   <section id="faq">
     <h2>Questions</h2>
-    <details><summary>Is Rhode Island Eats free?</summary><p>Completely: no price, no ads, no in-app purchases and no account to create. It&#x27;s an iPhone and iPad app on its way to the App Store, with no Android version yet; until it&#x27;s out, the web search here works in any browser.</p></details><details><summary>Where do the lists come from?</summary><p>Two kinds of source. The hot wiener, clam shack, Federal Hill, pizza strip, Portuguese, lemonade-and-creamery and oldest-places lists are our own research from fall 2026, with a 2025 or 2026 source behind each place: a dated magazine guide or local news story, or the place&#x27;s own website. The wider directory of 2,828 restaurants starts from Overture Maps&#x27; open place data and keeps the kinds of listing that proved reliable against the Department of Health&#x27;s own license list.</p></details><details><summary>Where can I get hot wieners?</summary><p>Our hot wiener list has 6 hand-checked New York System counters in 4 cities and towns, from Olneyville in Providence, a James Beard America&#x27;s Classic, to Warren. Order them all the way: meat sauce, mustard, onions and celery salt. In the web search, the list puts the nearest first once you share your location.</p></details><details><summary>How do I check a Rhode Island restaurant&#x27;s inspection?</summary><p>The Department of Health&#x27;s Center for Food Protection is the one restaurant inspector for the whole state. Its reports list the violations found, with no score, grade or placard, and they&#x27;re in the department&#x27;s own search. They aren&#x27;t published as data, so we link them from every place rather than copy them, and we compute no grade.</p></details><details><summary>Does it show which places serve alcohol?</summary><p>No. Each city and town issues its own liquor licenses and there&#x27;s no statewide list we can read, so we don&#x27;t say either way. Unknown is never no.</p></details><details><summary>Does it show ratings and reviews?</summary><p>Not from us. Tapping a place opens Apple Maps&#x27; own card inside the app, with Apple&#x27;s current ratings, hours, photos and directions. None of our lists is sorted by anyone&#x27;s rating.</p></details><details><summary>Does it need my location?</summary><p>No. Location only matters for putting the nearest places first. If you share it, it stays on your iPhone or iPad and never reaches us, and the app works fine without it. On this website, Near me reads your location inside your browser and nowhere else.</p></details><details><summary>A place has closed, or something&#x27;s wrong. How do I tell you?</summary><p>Write to nick@eatsranked.com with the place&#x27;s name, its town and what changed. Corrections ship with the next data update.</p></details>
+    <details><summary>Is Rhode Island Eats free?</summary><p>Completely: no price, no ads and no account to create. It&#x27;s a website, so it works in any browser, on any phone or computer. The same guide is in Eats Ranked for iPhone and iPad, coming soon to the App Store.</p></details><details><summary>Where do the lists come from?</summary><p>Two kinds of source. The hot wiener, clam shack, Federal Hill, pizza strip, Portuguese, lemonade-and-creamery and oldest-places lists are our own research from fall 2026, with a 2025 or 2026 source behind each place: a dated magazine guide or local news story, or the place&#x27;s own website. The wider directory of 2,828 restaurants starts from Overture Maps&#x27; open place data and keeps the kinds of listing that proved reliable against the Department of Health&#x27;s own license list.</p></details><details><summary>Where can I get hot wieners?</summary><p>Our hot wiener list has 6 hand-checked New York System counters in 4 cities and towns, from Olneyville in Providence, a James Beard America&#x27;s Classic, to Warren. Order them all the way: meat sauce, mustard, onions and celery salt. In the web search, the list puts the nearest first once you share your location.</p></details><details><summary>How do I check a Rhode Island restaurant&#x27;s inspection?</summary><p>The Department of Health&#x27;s Center for Food Protection is the one restaurant inspector for the whole state. Its reports list the violations found, with no score, grade or placard, and they&#x27;re in the department&#x27;s own search. They aren&#x27;t published as data, so we link them from every place rather than copy them, and we compute no grade.</p></details><details><summary>Does it show which places serve alcohol?</summary><p>No. Each city and town issues its own liquor licenses and there&#x27;s no statewide list we can read, so we don&#x27;t say either way. Unknown is never no.</p></details><details><summary>Does it show ratings and reviews?</summary><p>Not from us. In the web search, each place links to Apple Maps, which has Apple&#x27;s current ratings, hours, photos and directions. None of our lists is sorted by anyone&#x27;s rating.</p></details><details><summary>Does it need my location?</summary><p>No. Location only matters for putting the nearest places first, and the search works fine without it. If you share it, Near me reads your location inside your browser and nowhere else; it never reaches us.</p></details><details><summary>A place has closed, or something&#x27;s wrong. How do I tell you?</summary><p>Write to nick@eatsranked.com with the place&#x27;s name, its town and what changed. Corrections ship with the next data update.</p></details>
   </section>
 
   <section id="download" class="final">
     <h2>Find your next clam cake</h2>
-    <p class="sub">The iPhone and iPad app is almost here, and it's free. Ask for early access.</p>
-    <div class="cta-row"><a class="btn store-btn" href="mailto:nick@eatsranked.com?subject=Rhode%20Island%20Eats%20early%20access&amp;body=Send%20me%20the%20TestFlight%20link."><span class="store-label">Ask for early access</span></a></div>
+    <p class="sub">Everything here works in your browser today. The same Rhode Island guide is in <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked for iPhone and iPad</a>, one free app with the state guides inside, coming soon to the App Store.</p>
+    <div class="cta-row"><a class="btn" href="/rhode-island-eats/explore/">Search Rhode Island restaurants</a><a class="btn btn-ghost" href="https://eatsranked.com/#app" rel="noopener">About the Eats Ranked app</a></div>
   </section>
   </main>
   <footer>
     <nav aria-label="Footer">
-      <a href="/rhode-island-eats/">Rhode Island Eats app</a>
+      <a href="/rhode-island-eats/">Rhode Island Eats home</a>
       <a href="/rhode-island-eats/explore/">Search Rhode Island restaurants</a>
       <a href="/rhode-island-eats/rhode-island-hot-wieners.html">Hot wieners</a>
       <a href="/rhode-island-eats/rhode-island-clam-shacks.html">Clam shacks &amp; stuffies</a>
@@ -401,26 +365,15 @@
       <a href="/rhode-island-eats/rhode-island-james-beard-restaurants.html">James Beard honors</a>
       <a href="/rhode-island-eats/rhode-island-restaurant-inspections.html">Checking an inspection</a>
       <a href="/rhode-island-eats/cities/">Cities and towns</a>
+      <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked app</a>
       <a href="/rhode-island-eats/privacy.html">Privacy policy</a>
       <a href="/rhode-island-eats/terms.html">Terms of use</a>
       <a href="mailto:nick@eatsranked.com">Email us</a>
     </nav>
     <p>Place data: hand-checked research by Rhode Island Eats (fall 2026); RIGIS Licensed Food Markets (2025) and Municipalities (1997), from the RI Division of Statewide Planning and the Rhode Island Department of Health (RIGIS data, provided as is); Overture Maps Foundation places (CDLA Permissive 2.0) and addresses (open address sources under permissive licenses, docs.overturemaps.org/attribution). Not affiliated with or endorsed by the State of Rhode Island, the Rhode Island Department of Health, RIGIS, any city or town, any restaurant or chain, or the James Beard Foundation. James Beard Foundation and James Beard Award are trademarks of the James Beard Foundation. Places open and close, so check before you go.</p>
-    <p>© 2026 Rhode Island Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, restaurant apps state by state.</p>
+    <p>© 2026 Rhode Island Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, free restaurant guides state by state.</p>
     <p>Created by <a href="https://work-with-nick.com/" rel="author">Nick Soderstrom</a>.</p>
   </footer>
 </div>
-<script>
-  // Once the App Store listing exists, paste its URL here (looks like https://apps.apple.com/app/id123456789).
-  // Every button switches from "Ask for early access" to "Download on the App Store" automatically (then use Apple's badge artwork,
-  // see store_button() in scripts/make-site.py). Also fill in the apple-itunes-app meta tag in <head> on every page, and put the
-  // MobileApplication "offers" back in the landing page's JSON-LD (re-run scripts/make-site.py after editing it there).
-  var APP_STORE_URL = "";
-  if (APP_STORE_URL) {
-    document.querySelectorAll(".store-btn").forEach(function (b) { b.href = APP_STORE_URL; b.rel = "noopener"; });
-    document.querySelectorAll(".store-label").forEach(function (l) { l.textContent = "Download on the App Store"; });
-    document.querySelectorAll(".store-note").forEach(function (n) { n.textContent = "Free for iPhone and iPad."; });
-  }
-</script>
 </body>
 </html>
